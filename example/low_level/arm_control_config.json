@@ -1,0 +1,97 @@
+{
+    "control_dt": 0.02,
+    "max_joint_velocity": 0.5,
+
+    "robots": {
+        "adam_lite": [
+            "hipPitch_Left", "hipRoll_Left", "hipYaw_Left",
+            "kneePitch_Left", "anklePitch_Left", "ankleRoll_Left",
+            "hipPitch_Right", "hipRoll_Right", "hipYaw_Right",
+            "kneePitch_Right", "anklePitch_Right", "ankleRoll_Right",
+            "waistRoll", "waistPitch", "waistYaw",
+            "shoulderPitch_Left", "shoulderRoll_Left", "shoulderYaw_Left",
+            "elbow_Left", "wristYaw_Left",
+            "shoulderPitch_Right", "shoulderRoll_Right", "shoulderYaw_Right",
+            "elbow_Right", "wristYaw_Right"
+        ],
+        "adam_sp": [
+            "hipPitch_Left", "hipRoll_Left", "hipYaw_Left",
+            "kneePitch_Left", "anklePitch_Left", "ankleRoll_Left",
+            "hipPitch_Right", "hipRoll_Right", "hipYaw_Right",
+            "kneePitch_Right", "anklePitch_Right", "ankleRoll_Right",
+            "waistRoll", "waistPitch", "waistYaw",
+            "shoulderPitch_Left", "shoulderRoll_Left", "shoulderYaw_Left",
+            "elbow_Left", "wristYaw_Left", "wristPitch_Left", "wristRoll_Left",
+            "shoulderPitch_Right", "shoulderRoll_Right", "shoulderYaw_Right",
+            "elbow_Right", "wristYaw_Right", "wristPitch_Right", "wristRoll_Right"
+        ],
+        "adam_pro": [
+            "hipPitch_Left", "hipRoll_Left", "hipYaw_Left",
+            "kneePitch_Left", "anklePitch_Left", "ankleRoll_Left",
+            "hipPitch_Right", "hipRoll_Right", "hipYaw_Right",
+            "kneePitch_Right", "anklePitch_Right", "ankleRoll_Right",
+            "waistRoll", "waistPitch", "waistYaw",
+            "neckYaw", "neckPitch",
+            "shoulderPitch_Left", "shoulderRoll_Left", "shoulderYaw_Left",
+            "elbow_Left", "wristYaw_Left", "wristPitch_Left", "wristRoll_Left",
+            "shoulderPitch_Right", "shoulderRoll_Right", "shoulderYaw_Right",
+            "elbow_Right", "wristYaw_Right", "wristPitch_Right", "wristRoll_Right"
+        ],
+        "adam_u": [
+            "waistRoll", "waistPitch", "waistYaw",
+            "neckYaw", "neckPitch",
+            "shoulderPitch_Left", "shoulderRoll_Left", "shoulderYaw_Left",
+            "elbow_Left", "wristYaw_Left", "wristPitch_Left", "wristRoll_Left",
+            "shoulderPitch_Right", "shoulderRoll_Right", "shoulderYaw_Right",
+            "elbow_Right", "wristYaw_Right", "wristPitch_Right", "wristRoll_Right"
+        ]
+    },
+
+    "pd": {
+        "hipPitch":       {"kp": 400.0, "kd": 6.1},
+        "hipRoll":        {"kp": 700.0, "kd": 30.0},
+        "hipYaw":         {"kp": 405.0, "kd": 6.1},
+        "kneePitch":      {"kp": 400.0, "kd": 8.0},
+        "anklePitch":     {"kp": 40.0,  "kd": 2.5},
+        "ankleRoll":      {"kp": 0.0,   "kd": 0.35},
+        "waistRoll":      {"kp": 405.0, "kd": 6.1},
+        "waistPitch":     {"kp": 405.0, "kd": 6.1},
+        "waistYaw":       {"kp": 205.0, "kd": 4.1},
+        "neckYaw":        {"kp": 40.0,  "kd": 1.0},
+        "neckPitch":      {"kp": 40.0,  "kd": 1.0},
+        "shoulderPitch":  {"kp": 150.0, "kd": 4.0},
+        "shoulderRoll":   {"kp": 150.0, "kd": 4.0},
+        "shoulderYaw":    {"kp": 40.0,  "kd": 1.0},
+        "elbow":          {"kp": 100.0, "kd": 2.0},
+        "wristYaw":       {"kp": 15.0,  "kd": 0.9},
+        "wristPitch":     {"kp": 15.0,  "kd": 0.9},
+        "wristRoll":      {"kp": 15.0,  "kd": 0.9}
+    },
+
+    "poses": {
+        "default": {
+            "shoulderPitch_Left": 0.0, "shoulderRoll_Left": 0.1,
+            "shoulderYaw_Left": 0.0, "elbow_Left": -0.3,
+            "wristYaw_Left": 0.0, "wristPitch_Left": 0.0, "wristRoll_Left": 0.0,
+            "shoulderPitch_Right": 0.0, "shoulderRoll_Right": -0.1,
+            "shoulderYaw_Right": 0.0, "elbow_Right": -0.3,
+            "wristYaw_Right": 0.0, "wristPitch_Right": 0.0, "wristRoll_Right": 0.0
+        },
+        "spread": {
+            "shoulderPitch_Left": 0.0, "shoulderRoll_Left": 1.5,
+            "shoulderYaw_Left": 0.0, "elbow_Left": 0.0,
+            "wristYaw_Left": 0.0, "wristPitch_Left": 0.0, "wristRoll_Left": 0.0,
+            "shoulderPitch_Right": 0.0, "shoulderRoll_Right": -1.5,
+            "shoulderYaw_Right": 0.0, "elbow_Right": 0.0,
+            "wristYaw_Right": 0.0, "wristPitch_Right": 0.0, "wristRoll_Right": 0.0
+        },
+        "down": {
+            "shoulderPitch_Left": 0.0, "shoulderRoll_Left": 0.0,
+            "shoulderYaw_Left": 0.0, "elbow_Left": 0.0,
+            "wristYaw_Left": 0.0, "wristPitch_Left": 0.0, "wristRoll_Left": 0.0,
+            "shoulderPitch_Right": 0.0, "shoulderRoll_Right": 0.0,
+            "shoulderYaw_Right": 0.0, "elbow_Right": 0.0,
+            "wristYaw_Right": 0.0, "wristPitch_Right": 0.0, "wristRoll_Right": 0.0
+        }
+    }
+}

@@ -65,6 +65,37 @@ cd ~/pnd_sdk_python/example/low_level/adam_lite
 python3 open_arm.py 
 ```
 
+### Arm Control Example (all robots)
+
+A robot-agnostic upper-limb (arm-only) demo. It selects the robot via
+`--robot`, keeps legs/waist/neck holding their startup positions, and only
+drives the arm joints through a fixed sequence:
+
+1. **Reset** arms to the `default` pose
+2. **Spread** arms out horizontally (T-pose)
+3. **Lower** arms down (`down` pose)
+4. **Exit control** — ramp arm `kp` to 0 for a soft damping stop
+
+A background thread keeps publishing `lowcmd` at the control rate the whole
+time (even while idle / after the sequence), so the command never goes stale;
+it stops only when you press `Ctrl+C`.
+
+```bash
+cd ~/pnd_sdk_python/example/low_level
+# --robot: adam_lite / adam_sp / adam_pro / adam_u (default: adam_pro)
+# --net:   DDS network interface (default: lo)
+# --print-hz: real-time lowcmd/lowstate print rate in Hz, 0 to disable (default: 5)
+python3 arm_control_example.py --robot adam_lite --net lo
+```
+
+Notes:
+- The arm degrees of freedom and joint order are resolved automatically from
+  the actual `low_state` motor count (e.g. Adam Lite 23-DOF vs 25-DOF).
+- During each move it prints per-joint `cmd` (lowcmd) vs `state` (lowstate)
+  and the tracking error, and reports whether the target was reached.
+- The example uses topics `sim/lowcmd` / `sim/lowstate` for the simulator;
+  switch them to `rt/lowcmd` / `rt/lowstate` for a real robot.
+
 ## ❓ FAQ
 
 ### 1. Error during installation:
