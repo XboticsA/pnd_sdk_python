@@ -59,12 +59,6 @@ Example programs are located in:
 Ensure robot networking is configured correctly:  
 https://wiki.pndbotics.com
 
-### Open-arm Example
-```bash
-cd ~/pnd_sdk_python/example/low_level/adam_lite
-python3 open_arm.py 
-```
-
 ### Arm Control Example (all robots)
 
 A robot-agnostic upper-limb (arm-only) demo. It selects the robot via
@@ -148,6 +142,7 @@ Feel free to open issues or pull requests.
 
 | Version | Date       | Updates                                                                              |
 | ------- | ---------- | ------------------------------------------------------------------------------------ |
+| v1.2.1  | 2026-07-21 | Add arm control example |
 | v1.2.0  | 2026-01-22 | DDS refactoring version |
 | v1.0.3  | 2025-12-10 | - Add sp and lite </br> - Change wireless remote </br> - Add ddq and motor state|
 | v1.0.2  | 2025-11-20 | Add pd and add hand in example|
